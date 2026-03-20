@@ -6,11 +6,12 @@
 - 🛠️ **Key Projects:**
   - **Mimic Protocol & MimicApp** — My custom protocol and application focused on secure and private networking.
   - **Go-DLP** — A fast wrapper tool for downloading videos via yt-dlp.
+  - **TranslatorHoi4**
 
 ### 🛠 Tech Stack & Tools:
 ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 
 ### 📫 Let's Connect:
 [![Telegram](https://img.shields.io/badge/Telegram-@F3rruX777-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/F3rruX777)
