@@ -1,4 +1,4 @@
-# Hi there, I'm Andrei (Locon213 / FerruX) 👋
+# Hi there, I'm Locon213 / FerruX 👋
 
 ### 💻 What I do:
 - 🐹 **Main Language:** Go (Golang).
