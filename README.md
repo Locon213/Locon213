@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi there, I'm Andrei (Locon213 / FerruX) 👋
 
-<!--
-**Locon213/Locon213** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 What I do:
+- 🐹 **Main Language:** Go (Golang).
+- 🛡️ **Cybersecurity & Networking:** Exploring network censorship bypass and developing custom VPN protocols.
+- 🛠️ **Key Projects:**
+  - **Mimic Protocol & MimicApp** — My custom protocol and application focused on secure and private networking.
+  - **Go-DLP** — A fast wrapper tool for downloading videos via yt-dlp.
 
-Here are some ideas to get you started:
+### 🛠 Tech Stack & Tools:
+![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📫 Let's Connect:
+[![Telegram](https://img.shields.io/badge/Telegram-@F3rruX777-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/F3rruX777)
+![Discord](https://img.shields.io/badge/Discord-f3rrux777-%235865F2?style=for-the-badge&logo=discord&logoColor=white)
+
+### 📈 GitHub Stats:
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Locon213&show_icons=true&theme=tokyonight)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Locon213&layout=compact&theme=tokyonight)
