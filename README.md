@@ -10,6 +10,8 @@
 
 ### 🛠 Tech Stack & Tools:
 ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/typescript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows)
 ![EndeavourOS](https://img.shields.io/badge/EndeavourOS-9444FF?style=for-the-badge&logo=endeavouros&logoColor=white)
@@ -19,5 +21,5 @@
 ![Discord](https://img.shields.io/badge/Discord-f3rrux777-%235865F2?style=for-the-badge&logo=discord&logoColor=white)
 
 ### 📈 GitHub Stats:
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Locon213&show_icons=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Locon213&layout=compact&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats-fast.vercel.app/api?username=Locon213&show_icons=true&theme=tokyonight)
+![Top Langs](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Locon213&layout=compact&theme=tokyonight)
