@@ -19,6 +19,8 @@
 ### 📫 Let's Connect:
 [![Telegram](https://img.shields.io/badge/Telegram-@F3rruX777-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/F3rruX777)
 ![Discord](https://img.shields.io/badge/Discord-f3rrux777-%235865F2?style=for-the-badge&logo=discord&logoColor=white)
+[![Main Email](https://img.shields.io/badge/📧_Main-andrei070220111@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:andrei070220111@gmail.com)
+[![Secondary Email](https://img.shields.io/badge/📬_Secondary-j6075615@gmail.com-4285F4?style=for-the-badge&logo=gmail&logoColor=white)](mailto:j6075615@gmail.com)
 
 ### 📈 GitHub Stats:
 ![GitHub Stats](https://github-readme-stats-fast.vercel.app/api?username=Locon213&show_icons=true&theme=tokyonight)
